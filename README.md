@@ -4,8 +4,7 @@ How I designed and shipped an internal analytics platform that replaced a legacy
 a manufacturer, and how it proves its own numbers are right.
 
 This repository contains no source code and no data. It is the architecture, the decisions, and the trade-offs behind them.
-The implementation is private. I am building a runnable
-version of the pipeline on synthetic data; it will be linked here when it is public.
+The implementation is private.
 
 Stack: Python 3.12, Flask, PostgreSQL 16, psycopg3, gunicorn, Docker, GitHub Actions, OIDC against
 Microsoft Entra ID. Source system is a hosted ERP on SQL Server, read through unixODBC.
